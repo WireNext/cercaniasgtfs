@@ -16,7 +16,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 10T0017C5  ,C5  ,Mostoles el Soto                        -Humanes                                 ,2,FECB00,FFFFFF                                    
 10T0018C5  ,C5  ,Humanes                                 -Mostoles el Soto                        ,2,FECB00,FFFFFF                                    
 10T0027C8a ,C8a ,Atocha                                  -El Escorial                             ,2,868584,FFFFFF                                    
-10T0035C5  ,C5  ,                                        -Fuenlabrada                             ,2,FECB00,FFFFFF                                    
 10T0047C5  ,C5  ,Atocha                                  -Fuenlabrada                             ,2,FECB00,FFFFFF                                    
 10T0048C5  ,C5  ,Fuenlabrada                             -Atocha                                  ,2,FECB00,FFFFFF                                    
 10T0050C2  ,C2  ,Atocha                                  -Guadalajara                             ,2,00943D,FFFFFF                                    
@@ -120,8 +119,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 40T0020C5  ,C5  ,Caudiel                                 -Valencia Nord                           ,2,018A27,FFFFFF                                    
 40T0021C6  ,C6  ,Valencia Nord                           -Castello de la Plana                    ,2,0D3386,FFFFFF                                    
 40T0022C6  ,C6  ,Castello de la Plana                    -Valencia Nord                           ,2,0D3386,FFFFFF                                    
-40T0025C3  ,C3  ,BuÃ±ol                                   -Valencia - Sant Isidre                  ,2,7A2780,FFFFFF                                    
-40T0026C3  ,C3  ,Valencia - Sant Isidre                  -BuÃ±ol                                   ,2,7A2780,FFFFFF                                    
 40T0029C2  ,C2  ,Benifaio - Almussafes                   -Xativa                                  ,2,F79529,FFFFFF                                    
 40T0030C2  ,C2  ,Xativa                                  -Benifaio - Almussafes                   ,2,F79529,FFFFFF                                    
 40T0031C5  ,C5  ,                                        -                                        ,2,018A27,FFFFFF                                    

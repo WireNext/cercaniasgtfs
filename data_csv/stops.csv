@@ -405,8 +405,6 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding
 10409,ArÃ©valo,41.047123,-4.701988,2
 10500,Medina del Campo,41.317617,-4.909923,1
 10600,Valladolid-Campo Grande,41.642167,-4.726986,1
-10602,CabezÃ³n del Pisuerga,41.737276,-4.651294,2
-10605,DueÃ±as,41.87048,-4.541216,2
 11000,Venta de BaÃ±os,41.91736,-4.495844,2
 11004,Magaz,41.976561,-4.432114,2
 11006,Quintana del Puente,42.079974,-4.19858,2
@@ -532,7 +530,6 @@ stop_id,stop_name,stop_lat,stop_lon,wheelchair_boarding
 14235,Arenas de IguÃ±a,43.1850828,-4.0500754,1
 14236,VioÃ±o,43.360647,-3.9648063,2
 14237,Muriedas-BahÃ­a,43.4216858,-3.8441175,2
-15004,Paredes de Nava,42.150694,-4.697599,2
 15118,Puente de los Fierros,43.0715986,-5.769465,1
 15119,La Frecha,43.096167,-5.7985997,2
 15120,Campomanes,43.1100681,-5.8164466,1
