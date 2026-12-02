@@ -159,8 +159,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0004R2N ,R2N ,MaÃ§anet-Massanes                        -Aeroport                                ,2,D0DF00,FFFFFF                                    
 51T0007R2S ,R2S ,Sant Vicenc de Calders                  -Barcelona-EstaciÃ³ de FranÃ§a             ,2,146520,FFFFFF                                    
 51T0008R2S ,R2S ,Barcelona-EstaciÃ³ de FranÃ§a             -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
-51T0011R2S ,R2S ,Sant Vicenc de Calders                  -Barcelona-EstaciÃ³ de FranÃ§a             ,2,146520,FFFFFF                                    
-51T0012R2S ,R2S ,Barcelona-EstaciÃ³ de FranÃ§a             -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
 51T0013R2  ,R2  ,Sant Vicenc de Calders                  -MaÃ§anet-Massanes                        ,2,26A741,FFFFFF                                    
 51T0014R2  ,R2  ,MaÃ§anet-Massanes                        -Sant Vicenc de Calders                  ,2,26A741,FFFFFF                                    
 51T0015R3  ,R3  ,L'Hospitalet de Llobregat               -PuigcerdÃ                                ,2,E54A3C,FFFFFF                                    
@@ -188,6 +186,7 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0093R11 ,R11 ,Figueres                                -Barcelona-Sants                         ,2,0069AA,FFFFFF                                    
 51T0094R11 ,R11 ,Barcelona-Sants                         -Figueres                                ,2,0069AA,FFFFFF                                    
 51T0095R2  ,R2  ,El Prat de Llobregat                    -Barcelona-Sant Andreu                   ,2,26A741,FFFFFF                                    
+51T0096R2  ,R2  ,Barcelona-Sant Andreu                   -El Prat de Llobregat                    ,2,26A741,FFFFFF                                    
 51T0097R15 ,R15 ,Riba-roja d'Ebre                        -Caspe                                   ,2,978571,FFFFFF                                    
 51T0098R15 ,R15 ,Caspe                                   -Riba-roja d'Ebre                        ,2,978571,FFFFFF                                    
 51T0099RL3 ,RL3 ,Lleida                                  -Cervera                                 ,2,B6AE33,FFFFFF                                    
@@ -223,32 +222,34 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0175R13 ,R13 ,La Plana-Picamoixons                    -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
 51T0176R13 ,R13 ,Sant Vicenc de Calders                  -La Plana-Picamoixons                    ,2,146520,FFFFFF                                    
 51T0185R4  ,R4  ,Barcelona-Fabra i Puig                  -CornellÃ                                 ,2,F7A30D,FFFFFF                                    
-51T0187R13 ,R13 ,La Plana-Picamoixons                    -Lleida                                  ,3,146520,FFFFFF                                    
-51T0188R3  ,R3  ,Granollers-Canovelles                   -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
-51T0189R3  ,R3  ,La Garriga                              -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0190R3  ,R3  ,La Garriga                              -Ripoll                                  ,3,E54A3C,FFFFFF                                    
-51T0191R3  ,R3  ,La Garriga                              -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
-51T0192R3  ,R3  ,Centelles                               -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0193R3  ,R3  ,Centelles                               -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
-51T0194R3  ,R3  ,Vic                                     -La Garriga                              ,3,E54A3C,FFFFFF                                    
-51T0195R3  ,R3  ,Vic                                     -Centelles                               ,3,E54A3C,FFFFFF                                    
-51T0196R3  ,R3  ,Vic                                     -PuigcerdÃ                                ,3,E54A3C,FFFFFF                                    
-51T0197R3  ,R3  ,Vic                                     -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
-51T0198R3  ,R3  ,Vic                                     -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
-51T0199R3  ,R3  ,Ripoll                                  -La Garriga                              ,3,E54A3C,FFFFFF                                    
-51T0200R3  ,R3  ,Ripoll                                  -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0201R3  ,R3  ,Planoles                                -La Molina                               ,3,E54A3C,FFFFFF                                    
-51T0202R3  ,R3  ,Planoles                                -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
-51T0203R3  ,R3  ,La Molina                               -Planoles                                ,3,E54A3C,FFFFFF                                    
-51T0204R3  ,R3  ,PuigcerdÃ                                -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0205R3  ,R3  ,La Tor de Querol-Enveig                 -Vic                                     ,3,E54A3C,FFFFFF                                    
-51T0206R3  ,R3  ,La Tor de Querol-Enveig                 -Ripoll                                  ,3,E54A3C,FFFFFF                                    
-51T0207R13 ,R13 ,Lleida                                  -La Plana-Picamoixons                    ,3,146520,FFFFFF                                    
-51T0208R4  ,R4  ,Terrassa EstaciÃ³ del Nord               -Manresa                                 ,3,F7A30D,FFFFFF                                    
-51T0209R3  ,R3  ,Barcelona-Fabra i Puig                  -Granollers-Canovelles                   ,3,E54A3C,FFFFFF                                    
-51T0210R3  ,R3  ,Barcelona-Fabra i Puig                  -La Garriga                              ,3,E54A3C,FFFFFF                                    
-51T0211R3  ,R3  ,Barcelona-Fabra i Puig                  -Centelles                               ,3,E54A3C,FFFFFF                                    
-51T0212R3  ,R3  ,Barcelona-Fabra i Puig                  -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0187R15 ,R15 ,Flix                                    -Barcelona-EstaciÃ³ de FranÃ§a             ,2,978571,FFFFFF                                    
+51T0188R15 ,R15 ,Barcelona-EstaciÃ³ de FranÃ§a             -Flix                                    ,2,978571,FFFFFF                                    
+51T0191R13 ,R13 ,La Plana-Picamoixons                    -Lleida                                  ,3,146520,FFFFFF                                    
+51T0192R3  ,R3  ,Granollers-Canovelles                   -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
+51T0193R3  ,R3  ,La Garriga                              -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0194R3  ,R3  ,La Garriga                              -Ripoll                                  ,3,E54A3C,FFFFFF                                    
+51T0195R3  ,R3  ,La Garriga                              -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
+51T0196R3  ,R3  ,Centelles                               -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0197R3  ,R3  ,Centelles                               -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
+51T0198R3  ,R3  ,Vic                                     -La Garriga                              ,3,E54A3C,FFFFFF                                    
+51T0199R3  ,R3  ,Vic                                     -Centelles                               ,3,E54A3C,FFFFFF                                    
+51T0200R3  ,R3  ,Vic                                     -PuigcerdÃ                                ,3,E54A3C,FFFFFF                                    
+51T0201R3  ,R3  ,Vic                                     -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
+51T0202R3  ,R3  ,Vic                                     -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
+51T0203R3  ,R3  ,Ripoll                                  -La Garriga                              ,3,E54A3C,FFFFFF                                    
+51T0204R3  ,R3  ,Ripoll                                  -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0205R3  ,R3  ,Planoles                                -La Molina                               ,3,E54A3C,FFFFFF                                    
+51T0206R3  ,R3  ,Planoles                                -La Tor de Querol-Enveig                 ,3,E54A3C,FFFFFF                                    
+51T0207R3  ,R3  ,La Molina                               -Planoles                                ,3,E54A3C,FFFFFF                                    
+51T0208R3  ,R3  ,PuigcerdÃ                                -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0209R3  ,R3  ,La Tor de Querol-Enveig                 -Vic                                     ,3,E54A3C,FFFFFF                                    
+51T0210R3  ,R3  ,La Tor de Querol-Enveig                 -Ripoll                                  ,3,E54A3C,FFFFFF                                    
+51T0211R13 ,R13 ,Lleida                                  -La Plana-Picamoixons                    ,3,146520,FFFFFF                                    
+51T0212R4  ,R4  ,Terrassa EstaciÃ³ del Nord               -Manresa                                 ,3,F7A30D,FFFFFF                                    
+51T0213R3  ,R3  ,Barcelona-Fabra i Puig                  -Granollers-Canovelles                   ,3,E54A3C,FFFFFF                                    
+51T0214R3  ,R3  ,Barcelona-Fabra i Puig                  -La Garriga                              ,3,E54A3C,FFFFFF                                    
+51T0215R3  ,R3  ,Barcelona-Fabra i Puig                  -Centelles                               ,3,E54A3C,FFFFFF                                    
+51T0216R3  ,R3  ,Barcelona-Fabra i Puig                  -Vic                                     ,3,E54A3C,FFFFFF                                    
 60T0001C1  ,C1  ,Abando                                  -Santurtzi                               ,2,D7001E,FFFFFF                                    
 60T0002C1  ,C1  ,Santurtzi                               -Abando                                  ,2,D7001E,FFFFFF                                    
 60T0003C2  ,C2  ,Abando                                  -Muskiz                                  ,2,0F8C2D,FFFFFF                                    
