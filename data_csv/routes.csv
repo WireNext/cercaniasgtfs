@@ -155,6 +155,7 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0002R1  ,R1  ,MaÃ§anet-Massanes                        -Molins de Rei                           ,2,7DBCEC,FFFFFF                                    
 51T0003R2N ,R2N ,Aeroport                                -MaÃ§anet-Massanes                        ,2,D0DF00,FFFFFF                                    
 51T0004R2N ,R2N ,MaÃ§anet-Massanes                        -Aeroport                                ,2,D0DF00,FFFFFF                                    
+51T0010R2S ,R2S ,Barcelona-EstaciÃ³ de FranÃ§a             -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
 51T0013R2  ,R2  ,Sant Vicenc de Calders                  -MaÃ§anet-Massanes                        ,2,26A741,FFFFFF                                    
 51T0014R2  ,R2  ,MaÃ§anet-Massanes                        -Sant Vicenc de Calders                  ,2,26A741,FFFFFF                                    
 51T0015R3  ,R3  ,L'Hospitalet de Llobregat               -PuigcerdÃ                                ,2,E54A3C,FFFFFF                                    
@@ -217,6 +218,8 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0140R13 ,R13 ,Vinaixa                                 -Lleida                                  ,2,146520,FFFFFF                                    
 51T0163R15 ,R15 ,                                        -Mora la Nova                            ,2,978571,FFFFFF                                    
 51T0164R15 ,R15 ,Mora la Nova                            -                                        ,2,978571,FFFFFF                                    
+51T0171R15 ,R15 ,Sant Vicenc de Calders                  -El Prat de Llobregat                    ,2,978571,FFFFFF                                    
+51T0172R15 ,R15 ,El Prat de Llobregat                    -Sant Vicenc de Calders                  ,2,978571,FFFFFF                                    
 51T0175R13 ,R13 ,La Plana-Picamoixons                    -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
 51T0176R13 ,R13 ,Sant Vicenc de Calders                  -La Plana-Picamoixons                    ,2,146520,FFFFFF                                    
 51T0185R4  ,R4  ,Barcelona-Fabra i Puig                  -CornellÃ                                 ,2,F7A30D,FFFFFF                                    
