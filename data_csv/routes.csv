@@ -224,7 +224,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0175R13 ,R13 ,La Plana-Picamoixons                    -Sant Vicenc de Calders                  ,2,146520,FFFFFF                                    
 51T0176R13 ,R13 ,Sant Vicenc de Calders                  -La Plana-Picamoixons                    ,2,146520,FFFFFF                                    
 51T0185R4  ,R4  ,Barcelona-Fabra i Puig                  -CornellÃ                                 ,2,F7A30D,FFFFFF                                    
-51T0186R4  ,R4  ,CornellÃ                                 -Barcelona-Fabra i Puig                  ,2,F7A30D,FFFFFF                                    
 51T0187R15 ,R15 ,Flix                                    -Barcelona-EstaciÃ³ de FranÃ§a             ,2,978571,FFFFFF                                    
 51T0188R15 ,R15 ,Barcelona-EstaciÃ³ de FranÃ§a             -Flix                                    ,2,978571,FFFFFF                                    
 51T0191R2  ,R2  ,GavÃ                                     -Barcelona-EstaciÃ³ de FranÃ§a             ,2,26A741,FFFFFF                                    
