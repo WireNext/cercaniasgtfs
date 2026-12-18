@@ -94,6 +94,8 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 31T0006T1  ,T1  ,Pelagatos                               -CÃ¡diz                                   ,2,C4D600,FFFFFF                                    
 31T0007C1  ,C1  ,Jerez de la Frontera                    -Las Aletas                              ,2,D7001E,FFFFFF                                    
 31T0008C1  ,C1  ,Las Aletas                              -Jerez de la Frontera                    ,2,D7001E,FFFFFF                                    
+31T0009T1  ,T1  ,RÃ­o Arillo                              -Alameda Solano                          ,2,C4D600,FFFFFF                                    
+31T0010T1  ,T1  ,Alameda Solano                          -RÃ­o Arillo                              ,2,C4D600,FFFFFF                                    
 32T0001C1  ,C1  ,MÃ¡laga-Centro Alameda                   -Fuengirola                              ,2,4a8ccc,FFFFFF                                    
 32T0002C1  ,C1  ,Fuengirola                              -MÃ¡laga-Centro Alameda                   ,2,4a8ccc,FFFFFF                                    
 32T0003C2  ,C2  ,MÃ¡laga-Centro Alameda                   -Ãlora                                   ,2,0fcf34,FFFFFF                                    
