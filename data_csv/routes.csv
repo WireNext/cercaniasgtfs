@@ -149,6 +149,7 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 45T0002C1  ,C1  ,Los Nietos                              -Cartagena                               ,2,D7001E,FFFFFF                                    
 46T0001C1  ,C1  ,Ferrol                                  -Ortigueira                              ,2,D7001E,FFFFFF                                    
 46T0002C1  ,C1  ,Ortigueira                              -Ferrol                                  ,2,D7001E,FFFFFF                                    
+46T0003C1  ,C1  ,                                        -                                        ,2,D7001E,FFFFFF                                    
 47T0001C1  ,C1  ,AsunciÃ³n-Universidad                    -Cistierna                               ,2,D7001E,FFFFFF                                    
 47T0002C1  ,C1  ,Cistierna                               -AsunciÃ³n-Universidad                    ,2,D7001E,FFFFFF                                    
 47T0009BUS ,BUS ,LeÃ³n                                    -AsunciÃ³n-Universidad                    ,3,D7001E,FFFFFF                                    
